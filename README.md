@@ -1,4 +1,9 @@
-# cc8550-lab_11
+# Atividade 11 - Testes não funcionais: desempenho, carga, estresse, escalabilidade e segurança
+
+- Cauan Sousa - 24.124.084-5
+- Enzo Bozzani - 24.122.020-1
+- Gustavo Bagio - 24.122.012-8
+- Paulo Vinicius - 24.122.042-5
 
 ## Plano de teste
 
